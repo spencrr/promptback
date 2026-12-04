@@ -32,12 +32,12 @@
     "hooks:run": "lefthook run pre-commit --all-files"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.2",
-    "@types/node": "^22.16.0",
+    "@biomejs/biome": "2.6.9",
+    "@types/node": "^22.20.7",
     "esbuild": "^0.28.2",
-    "lefthook": "^2.2.2",
+    "lefthook": "^2.2.4",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "allowScripts": {
     "@vscode/vsce-sign": false,
